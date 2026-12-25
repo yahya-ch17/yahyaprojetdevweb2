@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .r16{
+            background-color: darkblue;
+        }
+        .r32{
+            background-color: rgb(53, 137, 255);
+            color: darkblue;
+        }
+        img{
+            height: 25px;
+            width: 25px;
+            
+        }
+        #rm{
+            height: 30px;
+            font-weight: 50px;
+        }
+        td,h1{
+            text-align: center;
+            
+        }
+        .c1{
+            height: 50px;
+            width: 50px;
+            
+        }
+        .c3{
+            filter: invert();    
+        }
+        .c2{
+            display: flex;
+            align-items: center;
+            justify-content: start;
+            gap: 10px;
+            
+        }
+        td,tr,caption,h1{
+            font-weight: bold;
+            color: antiquewhite;
+        }
+        a,a:visited{
+            color: goldenrod;
+        }
+    </style>
+</head>
+<body>
+    <table border="2">
+        <caption ><h1 class="c2"><img class="c1" src="images/trn/Champions League.png" alt="">UEFA Champions League</h1></caption>
+        <tr>
+            <th>#</th>
+            <th><img class="c3" src="images/others/logo.png" alt="Team"></th>
+            <th><img src="images/others/game.png" alt="Matches Played"></th>
+            <th><img src="images/others/win.png" alt="Wins"></th>
+            <th><img src="images/others/draw.png" alt="Draws"></th>
+            <th><img src="images/others/loss.png" alt="Losses"></th>
+            <th><img src="images/others/rating.png" alt="PTS"></th>
+            <th><img class="c3" src="images/others/goal.png" alt="GF"></th>
+            <th><img src="images/others/og.jpg" alt="GA"></th>
+            <th><img class="c3" src="images/others/diff.png" alt="Diff"></th>
+        </tr>
+        <tr>
+            <td class="r16">1</td>
+            <td class="c2"><img src="images/teams/Real Madrid.png" id="rm" alt="">Real Madrid</td>
+            <td>6</td>
+            <td>6</td>
+            <td>0</td>
+            <td>0</td>
+            <td>18</td>
+            <td>22</td>
+            <td>10</td>
+            <td>12</td>
+        </tr>
+        <tr>
+            <td class="r16">2</td>
+            <td class="c2"><img src="images/teams/FC Barcelona.png" alt="">FC Barcelona</td>
+            <td>6</td>
+            <td>5</td>
+            <td>0</td>
+            <td>1</td>
+            <td>15</td>
+            <td>20</td>
+            <td>8</td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td class="r16">3</td>
+            <td class="c2"><img src="images/teams/PSG.png" alt="">PSG</td>
+            <td>6</td>
+            <td>4</td>
+            <td>2</td>
+            <td>0</td>
+            <td>14</td>
+            <td>23</td>
+            <td>8</td>
+            <td>15</td>
+        </tr>
+         <tr>
+            <td class="r16">4</td>
+            <td class="c2"><img src="images/teams/Como.png" alt="">COMO 1907</td>
+            <td>6</td>
+            <td>4</td>
+            <td>1</td>
+            <td>1</td>
+            <td>13</td>
+            <td>20</td>
+            <td>6</td>
+            <td>14</td>
+        </tr>
+         <tr>
+            <td class="r16">5</td>
+            <td class="c2"><img src="images/teams/Real Betis.png" alt="">Real Betis</td>
+            <td>6</td>
+            <td>4</td>
+            <td>1</td>
+            <td>1</td>
+            <td>13</td>
+            <td>10</td>
+            <td>6</td>
+            <td>4</td>
+        </tr>
+            
+         <tr>
+            <td class="r16">6</td>
+            <td class="c2"><img src="images/teams/Dortmund.png" alt="">Borussia Dortmund</td>
+            <td>6</td>
+            <td>4</td>
+            <td>1</td>
+            <td>1</td>
+            <td>13</td>
+            <td>10</td>
+            <td>7</td>
+            <td>3</td>
+        </tr>
+         <tr>
+            <td class="r16">7</td><td class="c2"><img src="images/teams/Liverpool.png" alt="">FC Liverpool</td>
+            <td>6</td>
+            <td>4</td>
+            <td>0</td>
+            <td>2</td>
+            <td>12</td>
+            <td>18</td>
+            <td>12</td>
+            <td>6</td>
+        </tr>
+         <tr>
+            <td class="r16">8</td>
+            <td class="c2"><img src="images/teams/Sporting.png" alt="">Sporting CP</td>
+            <td>6</td>
+            <td>3</td>
+            <td>2</td>
+            <td>1</td>
+            <td>11</td>
+            <td>10</td>
+            <td>6</td>
+            <td>4</td>
+        </tr>
+         <tr>
+            <td class="r32">9</td>
+            <td class="c2"><img src="images/teams/Arsenal.png" alt="">Arsenal FC</td>
+            <td>6</td>
+            <td>3</td>
+            <td>2</td>
+            <td>1</td>
+            <td>11</td>
+            <td>11</td>
+            <td>8</td>
+            <td>3</td>
+        </tr>
+         <tr>
+            <td class="r32">10</td>
+            <td class="c2"><img src="images/teams/Aston Villa.png" alt="">Aston Villa</td>
+            <td>6</td>
+            <td>3</td>
+            <td>1</td>
+            <td>2</td>
+            <td>10</td>
+            <td>13</td>
+            <td>8</td>
+            <td>5</td>
+        </tr>
+         <tr>
+            <td class="r32">11</td>
+            <td class="c2"><img src="images/teams/Man City.png" alt="">Manchester City</td>
+            <td>6</td>
+            <td>3</td>
+            <td>1</td>
+            <td>2</td>
+            <td>10</td>
+            <td>15</td>
+            <td>11</td>
+            <td>4</td>
+        </tr>
+         <tr>
+            <td class="r32">12</td>
+            <td class="c2"><img src="images/teams/Galatasaray.png" alt="">Galatasaray SK</td>
+            <td>6</td>
+            <td>3</td>
+            <td>1</td>
+            <td>2</td>
+            <td>10</td>
+            <td>12</td>
+            <td>12</td>
+            <td>0</td>
+        </tr>
+         <tr>
+            <td class="r32">13</td>
+            <td class="c2"><img src="images/teams/Inter.png" alt="">Inter Milan</td>
+            <td>6</td>
+            <td>3</td>
+            <td>0</td>
+            <td>3</td>
+            <td>9</td>
+            <td>11</td>
+            <td>8</td>
+            <td>3</td>
+        </tr>
+         <tr>
+            <td class="r32">14</td>
+            <td class="c2"><img src="images/teams/Porto.png" alt="">FC Porto</td>
+            <td>6</td>
+            <td>3</td>
+            <td>0</td>
+            <td>3</td>
+            <td>9</td>
+            <td>9</td>
+            <td>8</td>
+            <td>1</td>
+        </tr>
+         <tr>
+            <td class="r32">15</td>
+            <td class="c2"><img src="images/teams/Club Brugge.png" alt="">Club Brugge</td>
+            <td>6</td>
+            <td>3</td>
+            <td>0</td>
+            <td>3</td>
+            <td>9</td>
+            <td>12</td>
+            <td>12</td>
+            <td>0</td>
+        </tr>
+         <tr>
+            <td class="r32">16</td>
+            <td class="c2"><img src="images/teams/Villareal CF.png" alt="">Villarreal CF</td>
+            <td>6</td>
+            <td>3</td>
+            <td>0</td>
+            <td>3</td>
+            <td>9</td>
+            <td>13</td>
+            <td>16</td>
+            <td>-3</td>
+        </tr>
+         <tr>
+            <td class="r32">17</td>
+            <td class="c2"><img src="images/teams/Fenerbahce.png" alt="">Fenerbahçe SK</td>
+            <td>6</td>
+            <td>2</td>
+            <td>3</td>
+            <td>1</td>
+            <td>9</td>
+            <td>9</td>
+            <td>13</td>
+            <td>-4</td>
+        </tr>
+         <tr>
+            <td class="r32">18</td>
+            <td class="c2"><img src="images/teams/Bayern.png" alt="">Bayern München</td>
+            <td>6</td>
+            <td>2</td>
+            <td>2</td>
+            <td>2</td>
+            <td>8</td>
+            <td>16</td>
+            <td>12</td>
+            <td>4</td>
+        </tr>
+         <tr>
+            <td class="r32">19</td>
+            <td class="c2"><img src="images/teams/Atlético Madrid.png" alt="">Atlético Madrid</td>
+            <td>6</td>
+            <td>2</td>
+            <td>2</td>
+            <td>2</td>
+            <td>8</td>
+            <td>7</td>
+            <td>6</td>
+            <td>5</td>
+        </tr>
+         <tr>
+            <td class="r32">20</td>
+            <td class="c2"><img src="images/teams/Man United.png" alt="">Manchester United</td>
+            <td>6</td>
+            <td>2</td>
+            <td>2</td>
+            <td>2</td>
+            <td>8</td>
+            <td>11</td>
+            <td>11</td>
+            <td>0</td>
+        </tr>
+         <tr>
+            <td class="r32">21</td>
+            <td class="c2"><img src="images/teams/Shakhtar.png" alt="">Shakhtar Donetsk</td>
+            <td>6</td>
+            <td>2</td>
+            <td>1</td>
+            <td>3</td>
+            <td>7</td>
+            <td>7</td>
+            <td>5</td>
+            <td>2</td>
+        </tr>
+         <tr>
+            <td class="r32">22</td>
+            <td class="c2"><img src="images/teams/Lask.png" alt="">LASK</td>
+            <td>6</td>
+            <td>2</td>
+            <td>1</td>
+            <td>3</td>
+            <td>7</td>
+            <td>12</td>
+            <td>12</td>
+            <td>0</td>
+        </tr>
+         <tr>
+            <td class="r32">23</td>
+            <td class="c2"><img src="images/teams/Stuttgart.png" alt="">VFB Stuttgart</td>
+            <td>6</td>
+            <td>2</td>
+            <td>1</td>
+            <td>3</td>
+            <td>7</td>
+            <td>7</td>
+            <td>7</td>
+            <td>0</td>
+        </tr>
+         <tr>
+            <td class="r32">24</td>
+            <td class="c2"><img src="images/teams/Viking.png" alt="">Viking FK</td>
+            <td>6</td>
+            <td>2</td>
+            <td>1</td>
+            <td>3</td>
+            <td>7</td>
+            <td>12</td>
+            <td>14</td>
+            <td>-2</td>
+        </tr>
+         <tr>
+            <td>25</td>
+            <td class="c2"><img src="images/teams/Napoli.png" alt="">Napoli SSC</td>
+            <td>6</td>
+            <td>2</td>
+            <td>1</td>
+            <td>3</td>
+            <td>7</td>
+            <td>10</td>
+            <td>14</td>
+            <td>-4</td>
+        </tr>
+         <tr>
+            <td>26</td>
+            <td class="c2"><img src="images/teams/Leipzig.png" alt="">RB Leipzig</td>
+            <td>6</td>
+            <td>2</td>
+            <td>1</td>
+            <td>3</td>
+            <td>7</td>
+            <td>9</td>
+            <td>13</td>
+            <td>-4</td>
+        </tr>
+         <tr>
+            <td>27</td>
+            <td class="c2"><img src="images/teams/Lille.png" alt="">Lille LOSC</td>
+            <td>6</td>
+            <td>2</td>
+            <td>1</td>
+            <td>3</td>
+            <td>7</td>
+            <td>7</td>
+            <td>11</td>
+            <td>-4</td>
+        </tr>
+         <tr>
+            <td>28</td>
+            <td class="c2"><img src="images/teams/Bodo.png" alt="">Bodo/Glimt</td>
+            <td>5</td>
+            <td>2</td>
+            <td>1</td>
+            <td>3</td>
+            <td>7</td>
+            <td>5</td>
+            <td>13</td>
+            <td>-8</td>
+        </tr>
+         <tr>
+            <td>29</td>
+            <td class="c2"><img src="images/teams/Roma.png" alt="">AS Roma</td>
+            <td>6</td>
+            <td>1</td>
+            <td>3</td>
+            <td>2</td>
+            <td>6</td>
+            <td>12</td>
+            <td>10</td>
+            <td>2</td>
+        </tr>
+         <tr>
+            <td>30</td>
+            <td class="c2"><img src="images/teams/Lens.png" alt="">RC Lens</td>
+            <td>6</td>
+            <td>2</td>
+            <td>0</td>
+            <td>4</td>
+            <td>6</td>
+            <td>9</td>
+            <td>19</td>
+            <td>-10</td>
+        </tr>
+         <tr>
+            <td>31</td>
+            <td class="c2"><img src="images/teams/PSV.png" alt="">PSV Eindhoven</td>
+            <td>6</td>
+            <td>1</td>
+            <td>2</td>
+            <td>3</td>
+            <td>5</td>
+            <td>5</td>
+            <td>10</td>
+            <td>-5</td>
+        </tr>
+         <tr>
+            <td>32</td>
+            <td class="c2"><img src="images/teams/Slavia Praha.png" alt="">Slavia Praha</td>
+            <td>6</td>
+            <td>1</td>
+            <td>1</td>
+            <td>4</td>
+            <td>4</td>
+            <td>10</td>
+            <td>13</td>
+            <td>-3</td>
+        </tr>
+         <tr>
+            <td>33</td>
+            <td class="c2"><img src="images/teams/AEK.png" alt="">AEK Athens</td>
+            <td>6</td>
+            <td>1</td>
+            <td>1</td>
+            <td>4</td>
+            <td>4</td>
+            <td>8</td>
+            <td>15</td>
+            <td>-7</td>
+        </tr>
+         <tr>
+            <td>34</td>
+            <td class="c2"><img src="images/teams/Feyenoord.png" alt="">Feyenoord</td>
+            <td>6</td>
+            <td>1</td>
+            <td>0</td>
+            <td>5</td>
+            <td>3</td>
+            <td>6</td>
+            <td>15</td>
+            <td>-9</td>
+        </tr>
+         <tr>
+            <td>35</td>
+            <td class="c2"><img src="images/teams/Sabah FK.png" alt="">Sabah FK</td>
+            <td>6</td>
+            <td>1</td>
+            <td>0</td>
+            <td>5</td>
+            <td>3</td>
+            <td>7</td>
+            <td>18</td>
+            <td>-11</td>
+        </tr>
+         <tr>
+            <td>36</td>
+            <td class="c2"><img src="images/teams/Bratislava.png" alt="">Slovan Bratislava</td>
+            <td>6</td>
+            <td>0</td>
+            <td>0</td>
+            <td>6</td>
+            <td>0</td>
+            <td>1</td>
+            <td>22</td>
+            <td>-21</td>
+        </tr>
+    </table>
+    <br>
+    <table>
+        <tr>
+            <td class="r16"></td>
+            <td>Qualified to Round Of 16</td>
+        </tr>
+        <tr>
+            <td class="r32"></td>
+            <td>Qualified to Round Of 32</td>
+        </tr>
+    </table>
+    <a href="choix1.html" >Return to Standings</a>
+</body>
+</html>

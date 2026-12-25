@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function enregistrer(){
+            np=document.getElementById("np").value
+            tel=document.getElementById("tel").value
+            cin=document.getElementById("cin").value
+            mail=document.getElementById("mail").value
+            dt=document.getElementById("dt").value
+            ty=document.getElementById("ty").value
+            tb=document.querySelector("tbody")
+            l=tb.insertRow()
+            td=l.insertCell()
+            td.innerHTML=np.toUpperCase()
+            td=l.insertCell()
+            td.innerHTML=tel
+            td=l.insertCell()
+            td.innerHTML=cin
+            td=l.insertCell()
+            td.innerHTML=ty
+            td=l.insertCell()
+            td.innerHTML=mail
+            d=new Date(dt)
+            dy=d.getFullYear()+1
+            dm=d.getMonth()+1
+            dd=d.getDate()
+            td=l.insertCell()
+            td.innerHTML=dy+"/"+dm+"/"+dd
+
+
+        }
+    </script>
+</head>
+<body>
+    <form action="">
+        <fieldset>
+            <legend></legend>
+        </fieldset>
+    </form>
+    <table class="table table-bordered">
+            <tr>
+                <th>Nom & Prénom</th>
+                <th>Téléphone</th>
+                <th>CIN</th>
+                <th>Type D'abonnement</th>
+                <th>E-mail</th>
+                <th>Date exp</th>
+            </tr>
+        </table>
+</body>
+</html>

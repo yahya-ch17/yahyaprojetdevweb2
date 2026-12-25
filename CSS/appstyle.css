@@ -1,0 +1,81 @@
+*{margin: 0; padding: 0;}
+body{
+    background: rgba(0, 0, 69, 1);
+    width: 100%;
+    height: 100vh;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    height: 15%;
+}
+img{
+    height: 100px;
+    width: 100px;
+    
+}
+
+header:nth-child(3){
+    align-self: flex-end;
+}
+nav{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    float: left;
+    width: 20%;
+}
+
+
+section{
+    display: flex;
+    justify-content: stretch;
+    width: 80%;
+}
+#pl{
+    height: 275px;
+    width: 250px;
+}
+iframe{
+    height: 100%;
+    width: 100%;
+    display: grid;
+}
+main{
+    display: flex;
+    justify-content: space-between;
+    height: 70%;
+}
+footer{
+    display: flex;
+    justify-content: space-around;
+    height: 15%;
+}
+#img{
+    height: 55px;
+    width: 60px;
+    margin-right: 10px;
+    margin-top: 40px;
+}
+.c2{
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: larger;
+    font-weight: bold;
+    text-decoration: wavy;
+    color: goldenrod;
+}
+h1{
+    color: darkred;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 70px;
+}
+.n{
+    align-self: flex-end;
+    margin-bottom: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-weight: bold;
+    color: goldenrod;
+}
