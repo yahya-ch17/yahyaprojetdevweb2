@@ -3,42 +3,75 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>N°29 Hamza Abdelkarim</title>
     <style>
-        table{
-            border-collapse: collapse;
-        }
         img{
             height: 25px;
             width: 25px;
         }
         td,h1{
             text-align: center;
-            
-        }
-        .c1{
-            display: flex;
-            justify-content: baseline;
         }
         td,tr,caption,h1{
             font-weight: bold;
             color: antiquewhite;
         }
-        #mm{
-            height: 250px;
-            width: 250px;
+        h1,h2{
+            color: gold;
+        }
+        th,td{
+            height: 30px;
+            width: 35px;
+        }
+        .c1{
+            text-align: left;
+            width: 210px;
+        }
+        .table{
+            width: 320px;
+        }
+        .stats{
+            width: 480px;
+            font-size: 14px;
+        }
+        #bs{
+            height: 300px;
+            width: 300px;
         }
         nav{
             display: flex;
             justify-content: space-around;
             flex-wrap: wrap;
         }
+        table{
+            border-collapse: collapse;
+        }
+        h1{
+            height: 70px;
+            background: linear-gradient(90deg, transparent, #000045, transparent);
+        }
+        table{
+            background: linear-gradient(160deg, #00002b, #000045);
+        }
+        th{
+            color: gold;
+            background: #6e0a0a;
+        }
+        .total{
+            background: linear-gradient(90deg, #6e0a0a, #a50044, #6e0a0a);
+        }
+        #bs{
+            background: linear-gradient(180deg, #a50044, #000045);
+        }
+        .c3{
+            filter: invert();
+        }
     </style>
 </head>
 <body>
     <h1>N°29 Hamza Abdelkarim</h1>
     <nav>
-        <table border="2">
+        <table class="table" border="2">
             <caption><h2>Info</h2></caption>
             <tr>
                 <th>Age</th>
@@ -65,14 +98,14 @@
                 <td>Striker</td>
             </tr>
         </table>
-        <img src="../images/players/FW/hamza.jpg" id="mm" alt="">
-        <table border="2" >
+        <img src="../images/players/FW/hamza.jpg" id="bs" alt="N°29 Hamza Abdelkarim">
+        <table class="stats" border="2">
             <caption><h2>Stats</h2></caption>
             <tr>
                 <th></th>
                 <th><img src="../images/others/game.png" alt="Games"></th>
-                <th><img src="../images/others/goal.png" alt="Goals"></th>
-                <th><img src="../images/others/assist.png" alt="Assists"></th>
+                <th><img class="c3" src="../images/others/goal.png" alt="Goals"></th>
+                <th><img class="c3" src="../images/others/assist.png" alt="Assists"></th>
                 <th><img src="../images/others/red.png" alt="Red Cards"> </th>
                 <th><img src="../images/others/yellow.png" alt="Yellow Cards"></th>
                 <th><img src="../images/others/chrono.png" alt="Minutes"></th>
@@ -118,7 +151,7 @@
                 <td>-</td>
                 <td>-</td>
             </tr>
-            <tr>
+            <tr class="total">
                 <td>Total</td>
                 <td>2</td>
                 <td>0</td>
