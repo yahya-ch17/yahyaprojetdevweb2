@@ -75,11 +75,10 @@ a[href="index.html"] {
 }
 
 section {
-  position: fixed;
-  top: 4%;
+  position: absolute;
+  top: 25px;
   right: 2%;
   width: 55%;
-  height: 92%;
   animation: apparition 0.6s;
 }
 
